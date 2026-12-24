@@ -1,13 +1,18 @@
 # fridge-2am-excuse-oneliner
 
-[![make.fun bounty](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69?utm_source=github&utm_medium=readme)
-[![make.fun rank](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/haoyuy260-cloud/fridge-2am-excuse-oneliner/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69?utm_source=github&utm_medium=readme)
-[![make.fun reward](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/haoyuy260-cloud/fridge-2am-excuse-oneliner/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69?utm_source=github&utm_medium=readme)
+[![make.fun bounty](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
+[![rank](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/haoyuy260-cloud/fridge-2am-excuse-oneliner/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
+[![reward](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/haoyuy260-cloud/fridge-2am-excuse-oneliner/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
 
-A one-line entry for the make.fun 2 a.m. fridge excuse bounty: a smart fridge, in its own voice, explains where the snacks went. The program validates that the line stays under 15 words and within 100 characters, then writes it to `entry.txt` in the output directory.
+A one-line entry for the make.fun 2 a.m. fridge excuse bounty.
+
+> I moved your snacks; 2 a.m. you has a record and no alibi.
 
 ## Run it
 
-```sh
-node main.ts
+```bash
+MAKEFUN_OUTPUT_DIR=./out node main.ts
+cat out/entry.txt
 ```
+
+Requires Node 22+. The program validates the line is at most 100 characters, fewer than 15 words, and a single line, then writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`).
